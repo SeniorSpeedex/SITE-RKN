@@ -7,6 +7,7 @@ from tensorflow.keras import applications
 from tensorflow.keras.preprocessing import image
 from tensorflow.keras.applications.vgg16 import preprocess_input
 import concurrent.futures
+from werkzeug.utils import secure_filename
 from PIL import Image
 import zipfile
 
@@ -75,7 +76,8 @@ def compare_images():
     if not (image_file.filename.endswith('.png') or image_file.filename.endswith('.jpg') or image_file.filename.endswith('.jpeg')):
         return "Пожалуйста, загрузите изображение в формате PNG, JPG или JPEG.", 400
 
-    original_image_path = os.path.join(IMAGE_FOLDER, image_file.filename)
+    filename = secure_filename(image_file.filename)
+    original_image_path = os.path.join(IMAGE_FOLDER, filename)
     image_file.save(original_image_path)
 
     print(f"Файл сохранен: {original_image_path}, размер: {os.path.getsize(original_image_path)} байт")
