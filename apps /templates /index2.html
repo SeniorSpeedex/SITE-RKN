@@ -31,7 +31,7 @@
             {% if uploaded_image %}
                 <h3>Загруженное изображение:</h3>
                 <div class="image-item">
-                    <img src="{{ url_for('static', filename='DASD/' ~ uploaded_image) }}" alt="Загруженное изображение" class="result-image-large">
+                    <img src="{{ url_for('static', filename='metric/' ~ uploaded_image) }}" alt="Загруженное изображение" class="result-image-large">
                 </div>
             {% endif %}
 
@@ -41,7 +41,7 @@
                     {% if results %}
                         {% for result in results %}
                             <div class="image-item">
-                                <img src="{{ url_for('static', filename='DASD/' ~ result) }}" alt="Копия" class="result-image">
+                                <img src="{{ url_for('static', filename='metric/' ~ result) }}" alt="Копия" class="result-image">
                             </div>
                         {% endfor %}
                     {% else %}
