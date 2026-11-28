@@ -11,7 +11,7 @@ from PIL import Image
 import zipfile
 
 app = Flask(__name__)
-app.secret_key = 'your_secret_key'
+app.secret_key = os.environ.get("FLASK_SECRET_KEY")
 
 IMAGE_FOLDER = 'static/metric/'
 os.makedirs(IMAGE_FOLDER, exist_ok=True)
@@ -172,4 +172,4 @@ def download():
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=False)
