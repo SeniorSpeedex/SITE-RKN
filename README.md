@@ -1,5 +1,9 @@
 # Semantic Image Similarity Search Website for FSUE "GRCHC"
+## Project Demo
 
+Watch the application in action(RUS):
+
+https://github.com/user-attachments/assets/d026ee59-097d-4efc-a875-c4708b681c54
 ## Project Structure
 
 The project should have the following structure:
