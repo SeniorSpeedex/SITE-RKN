@@ -1,41 +1,61 @@
-# Сайт по поиску смысловых копий изображений для ФГУП "ГРЧЦ"
-**Структура проекта для запуска:**
-   /Наш проект/
-      - ├── app2.py(или app2_updt.py)
-     -  ├── templates/
-     -  │   └── index2.html
-     -  └── static/
-      -     ├── images/
-         -  ├── style2.css
-          - └── logo.png 
-   ```bash
-   python app2.py
-   ```
-**Применяемые технологии:**
-1) Flask(Последняя версия)
-2) NumPy(Последняя версия)
-3) TensorFlow.keras(Последняя версия)
-4) Модель VGG16(Включена в Keras)
-5) Zipfile, pandas - для формирования ключевых наборов работы с моделью
-6) PIL - для работы с изображениями
-   -Всё является Open-Source и последними версиями!
+# Semantic Image Similarity Search Website for FSUE "GRCHC"
+
+## Project Structure
+
+The project should have the following structure:
+
+```text
+/Our Project/
+├── app2.py (or app2_updt.py)
+├── templates/
+│   └── index2.html
+└── static/
+    ├── images/
+    ├── style2.css
+    └── logo.png
+```
+
+## Technologies Used
+
+1. **Flask** — web application framework.
+2. **NumPy** — numerical computations and array operations.
+3. **TensorFlow Keras** — deep learning framework.
+4. **VGG16** — pre-trained image recognition model included in Keras.
+5. **Zipfile, Pandas** — tools for working with files and data.
+6. **PIL (Pillow)** — image processing.
+
+All technologies used are open-source.
+
+## Installation
+
+Install the required dependencies:
+
 ```bash
 pip install tensorflow numpy pandas flask zipfile pillow mimetypes datetime
 ```
-Чтобы запустить сайт, необходимо ввести
+
+## How to Run
+
+To start the website, run:
+
 ```bash
 python app2.py
 ```
-Или нажать кнопку старта в вашем IDE.
-**Kill-фичи:**
-1) Возможность скачивания изображений
-2) История поиска изображений
-3) Реализация системы фидбеков
 
-**TO-DO лист:**
-1) Расширить список определяемого программой контента до видеороликов
-2) Дообучить модель на фотографиях с экстримистскими наклонностями для 
-блокировки подобного контента автоматически
-3) Использовать фидбеки для дообучения модели.
+Alternatively, you can use the Run button in your IDE.
 
-# - Перед использованием пополните папка static/images изображениями для модели!!
+## Key Features
+
+1. Ability to download images.
+2. Search history.
+3. Feedback system.
+
+## TODO
+
+1. Extend the system's detection capabilities to include video content.
+2. Further train the model on images containing extremist content to enable automatic detection and blocking.
+3. Use user feedback to improve and further train the model.
+
+---
+
+**Important:** Before running the application, make sure to add images to the `static/images` folder. These images will be used by the model for comparison.
