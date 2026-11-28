@@ -12,6 +12,7 @@ from PIL import Image
 import zipfile
 
 app = Flask(__name__)
+app.config['MAX_CONTENT_LENGTH'] = 10 * 1024 * 1024
 app.secret_key = os.environ.get("FLASK_SECRET_KEY")
 
 IMAGE_FOLDER = 'static/metric/'
